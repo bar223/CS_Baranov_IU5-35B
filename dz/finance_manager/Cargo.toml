@@ -1,0 +1,9 @@
+[package]
+name = "finance_manager"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] } # для работы с датами с поддержкой serde
+serde = { version = "1.0", features = ["derive"] } # для сериализации
+serde_json = "1.0" # для работы с JSON

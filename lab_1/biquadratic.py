@@ -1,3 +1,4 @@
+# biquadratic.py
 import sys
 import math
 from typing import NamedTuple

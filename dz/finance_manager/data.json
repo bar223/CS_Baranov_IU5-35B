@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "date": "2024-01-10",
+    "category": "Зарплата",
+    "amount": 1500.0,
+    "transaction_type": "Income",
+    "description": "Основная зарплата за январь"
+  },
+  {
+    "id": 2,
+    "date": "2024-01-12",
+    "category": "Продукты",
+    "amount": 125.5,
+    "transaction_type": "Expense",
+    "description": "Покупка продуктов на неделю"
+  },
+  {
+    "id": 3,
+    "date": "2024-01-15",
+    "category": "Транспорт",
+    "amount": 45.0,
+    "transaction_type": "Expense",
+    "description": "Заправка автомобиля"
+  },
+  {
+    "id": 4,
+    "date": "2024-01-20",
+    "category": "Фриланс",
+    "amount": 300.0,
+    "transaction_type": "Income",
+    "description": "Разработка сайта"
+  },
+  {
+    "id": 5,
+    "date": "2024-01-22",
+    "category": "Развлечения",
+    "amount": 60.0,
+    "transaction_type": "Expense",
+    "description": "Поход в кино"
+  },
+  {
+    "id": 6,
+    "date": "2024-02-05",
+    "category": "Зарплата",
+    "amount": 1500.0,
+    "transaction_type": "Income",
+    "description": "Основная зарплата за февраль"
+  },
+  {
+    "id": 7,
+    "date": "2024-02-08",
+    "category": "Коммунальные услуги",
+    "amount": 120.0,
+    "transaction_type": "Expense",
+    "description": "Оплата за электричество"
+  },
+  {
+    "id": 8,
+    "date": "2024-02-10",
+    "category": "Образование",
+    "amount": 200.0,
+    "transaction_type": "Expense",
+    "description": "Покупка книг по программированию"
+  }
+]

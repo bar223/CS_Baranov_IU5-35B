@@ -1,0 +1,14 @@
+/home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/deps/libserde-7cac88f7400bb921.rmeta: /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs /home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/build/serde-5eaffcc6ae04c3f1/out/private.rs
+
+/home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/deps/libserde-7cac88f7400bb921.rlib: /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs /home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/build/serde-5eaffcc6ae04c3f1/out/private.rs
+
+/home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/deps/serde-7cac88f7400bb921.d: /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs /home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs /home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/build/serde-5eaffcc6ae04c3f1/out/private.rs
+
+/home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs:
+/home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs:
+/home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs:
+/home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs:
+/home/evgenii/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs:
+/home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/build/serde-5eaffcc6ae04c3f1/out/private.rs:
+
+# env-dep:OUT_DIR=/home/evgenii/rep/CS_Baranov_IU5-35B/dz/finance_manager/target/debug/build/serde-5eaffcc6ae04c3f1/out

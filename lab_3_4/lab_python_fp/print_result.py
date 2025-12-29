@@ -1,0 +1,49 @@
+# print_result.py
+def print_result(func):
+    """
+    Декоратор для вывода результата выполнения функции.
+    """
+    def wrapper(*args, **kwargs):
+        # Выполнение функции
+        result = func(*args, **kwargs)
+
+        # Вывод имени функции
+        print(func.__name__)
+
+        # Вывод результата в зависимости от типа
+        if isinstance(result, list):
+            for item in result:
+                print(item)
+        elif isinstance(result, dict):
+            for key, value in result.items():
+                print(f"{key} = {value}")
+        else:
+            print(result)
+
+        return result
+
+    return wrapper
+
+
+if __name__ == "__main__":
+    @print_result
+    def test_1():
+        return 1
+
+    @print_result
+    def test_2():
+        return 'iu5'
+
+    @print_result
+    def test_3():
+        return {'a': 1, 'b': 2}
+
+    @print_result
+    def test_4():
+        return [1, 2]
+
+    print('!!!!!!!!')
+    test_1()
+    test_2()
+    test_3()
+    test_4()
